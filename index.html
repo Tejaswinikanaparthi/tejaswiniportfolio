@@ -1,232 +1,526 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Kanaparthi Tejaswini | AI & Cloud Portfolio</title>
-
-<link rel="stylesheet" href="style.css">
-
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kanaparthi Tejaswini — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Syne+Mono&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
 </head>
-
 <body>
 
-<header>
-<div class="logo">
-Tejaswini<span>.</span>
-</div>
-
-<nav>
-<a href="#home">Home</a>
-<a href="#about">About</a>
-<a href="#skills">Skills</a>
-<a href="#projects">Projects</a>
-<a href="#contact">Contact</a>
-</nav>
-
-<a href="resume.pdf" target="_blank" class="resume-btn">
-View Resume
-</a>
-</header>
-
-
-<!-- HERO SECTION -->
-<section id="home" class="hero">
-
-<div class="hero-content">
-
-<p class="intro">Hello, I'm</p>
-
-<h1>
-Kanaparthi <span>Tejaswini</span>
-</h1>
-
-<h3 class="role">
-AI Engineer | Machine Learning | AWS Cloud
-</h3>
-
-<p class="desc">
-Building intelligent systems using AI/ML, Generative AI, and scalable cloud infrastructure.
-</p>
-
-<div class="hero-buttons">
-
-<button onclick="openModal()" class="hire-btn">
-Hire Me
-</button>
-
-<a href="resume.pdf" target="_blank" class="download-btn">
-Download Resume
-</a>
-
-</div>
-
-</div>
-
-</section>
-
-
-
-<!-- ABOUT -->
-<section id="about" class="about">
-
-<h2 class="section-title">About Me</h2>
-
-<div class="glass-card">
-
-<p>
-Computer Science student at VIT-AP University specializing in Artificial Intelligence,
-Machine Learning, and Cloud Architecting.
-
-Experienced in developing fraud detection systems, IoT safety solutions,
-and AI-powered intelligent applications using AWS and modern ML techniques.
-</p>
-
-</div>
-
-</section>
-
-
-
-<!-- SKILLS -->
-<section id="skills" class="skills">
-
-<h2 class="section-title">Skills</h2>
-
-<div class="grid">
-
-<div class="card">Java</div>
-<div class="card">C / C++</div>
-<div class="card">Machine Learning</div>
-<div class="card">LLMs</div>
-<div class="card">Prompt Engineering</div>
-<div class="card">Gemini API</div>
-<div class="card">AWS (EC2, Lambda, S3)</div>
-<div class="card">SQL</div>
-<div class="card">PowerBI</div>
-
-</div>
-
-</section>
-
-
-
-<!-- PROJECTS -->
-<section id="projects" class="projects">
-
-<h2 class="section-title">Projects</h2>
-
-<div class="glass-card project">
-
-<h3>Fraud Transaction Detection using AI/ML</h3>
-<p>
-Developed ML model for detecting fraudulent transactions using anomaly detection,
-feature engineering, and pattern recognition.
-</p>
-
-</div>
-
-<br>
-
-<div class="glass-card project">
-
-<h3>IoT-Based LPG Leakage Detector</h3>
-<p>
-Built smart IoT gas monitoring system with real-time alerts and auto gas cutoff
-mechanism for household safety.
-</p>
-
-</div>
-
-</section>
-
-
-
-<!-- CONTACT -->
-<section id="contact" class="contact">
-
-<h2 class="section-title">Contact</h2>
-
-<div class="glass-card contact-card">
-
-<p>
-📧 Email:
-<a href="mailto:kanaparthitejaswini02@gmail.com">
-kanaparthitejaswini02@gmail.com
-</a>
-</p>
-
-<p>
-📱 Phone:
-<a href="tel:+919652654297">
-+91 9652654297
-</a>
-</p>
-
-<p>
-💻 GitHub:
-<a href="https://github.com/tejaswini2115" target="_blank">
-github.com/tejaswini2115
-</a>
-</p>
-
-<p>
-🔗 LinkedIn:
-<a href="https://www.linkedin.com/in/tejaswini-kanaparthi-36b738323/" target="_blank">
-LinkedIn Profile
-</a>
-</p>
-
-<br>
-
-<h3>Send Message</h3>
-
-<form onsubmit="sendMail(event)">
-
-<input type="text" id="name" placeholder="Your Name" required>
-<input type="email" id="email" placeholder="Your Email" required>
-<textarea id="message" placeholder="Your Message" required></textarea>
-
-<button type="submit" class="hire-btn">
-Send Message
-</button>
-
-</form>
-
-</div>
-
-</section>
-
-
-
-<footer>
-© 2026 Kanaparthi Tejaswini
-</footer>
-
-
-
-<!-- MODAL -->
-<div id="modal" class="modal">
-
-<div class="modal-content">
-
-<span class="close" onclick="closeModal()">×</span>
-
-<h2>Contact Details</h2>
-
-<p>Email: kanaparthitejaswini02@gmail.com</p>
-<p>Phone: +91 9652654297</p>
-
-</div>
-
-</div>
-
-
-<script src="script.js"></script>
-
+  <!-- ── Progress Bar ── -->
+  <div id="progress-bar"></div>
+
+  <!-- ── Back to Top ── -->
+  <button id="back-to-top" aria-label="Back to top">↑</button>
+
+  <!-- ════════════ NAV ════════════ -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">KT<span class="logo-dot">.</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about"     class="nav-link">About</a></li>
+        <li><a href="#skills"    class="nav-link">Skills</a></li>
+        <li><a href="#projects"  class="nav-link">Projects</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#certs"     class="nav-link">Certs</a></li>
+        <li><a href="#contact"   class="nav-link">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ════════════ HERO ════════════ -->
+  <section id="hero">
+    <canvas id="particle-canvas"></canvas>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Available for Internships &amp; Opportunities
+      </div>
+      <h1 class="hero-name">
+        <span class="name-line" data-text="Kanaparthi">Kanaparthi</span>
+        <span class="name-line accent-line" data-text="Tejaswini">Tejaswini</span>
+      </h1>
+      <div class="hero-role">
+        <span class="role-prefix">&gt;_</span>
+        <span id="typed-text"></span>
+        <span class="type-cursor">|</span>
+      </div>
+      <p class="hero-desc">
+        Backend-focused CS undergraduate building scalable systems, real-time
+        applications &amp; production-grade infrastructure with Java, Spring Boot, and the cloud.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">
+          <span>View Projects</span>
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="mailto:tejaswinikanaparthi2@gmail.com" class="btn btn-outline">Get In Touch</a>
+      </div>
+      <div class="hero-socials">
+        <a href="https://github.com/tejaswinikanaparthi" target="_blank" class="social-pill">GitHub</a>
+        <a href="https://linkedin.com/in/tejaswini-kanaparthi" target="_blank" class="social-pill">LinkedIn</a>
+        <a href="tel:+919652654297" class="social-pill">+91-9652654297</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <div class="scroll-text">Scroll</div>
+      <div class="scroll-bar"></div>
+    </div>
+  </section>
+
+  <!-- ════════════ ABOUT ════════════ -->
+  <section id="about" class="section">
+    <div class="container grid-2">
+      <div class="about-left">
+        <div class="section-tag reveal">About Me</div>
+        <h2 class="section-title reveal delay-1">
+          Crafting backend systems<br>that actually <em>scale.</em>
+        </h2>
+        <p class="body-text reveal delay-2">
+          I'm a Computer Science undergraduate at VIT-AP University, driven by a deep passion
+          for building high-performance, scalable systems. From real-time fraud detection engines
+          to full-stack e-commerce platforms — I engineer solutions that run in the real world.
+        </p>
+        <p class="body-text reveal delay-2" style="margin-top:1rem;">
+          My sweet spot is the intersection of backend engineering, system design, and machine
+          learning — designing REST APIs, architecting databases, and shipping code that handles production load.
+        </p>
+        <div class="stats-grid reveal delay-3">
+          <div class="stat-card">
+            <div class="stat-num" data-target="89" data-decimal="true">0</div>
+            <div class="stat-label">CGPA at VIT-AP</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num" data-target="100">0</div>
+            <div class="stat-label">SSC Score %</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num" data-target="2">0</div>
+            <div class="stat-label">AWS Certifications</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num" data-target="6">0</div>
+            <div class="stat-label">Core Technologies</div>
+          </div>
+        </div>
+      </div>
+      <div class="about-right reveal delay-2">
+        <div class="terminal-box">
+          <div class="terminal-header">
+            <div class="t-dots">
+              <span class="t-dot red"></span>
+              <span class="t-dot yellow"></span>
+              <span class="t-dot green"></span>
+            </div>
+            <span class="t-title">tejaswini.java</span>
+          </div>
+          <div class="terminal-body">
+            <div class="t-line"><span class="t-kw">public class</span> <span class="t-cls">Tejaswini</span> {</div>
+            <div class="t-line t-indent"><span class="t-kw">String</span> name     <span class="t-op">=</span> <span class="t-str">"Kanaparthi Tejaswini"</span>;</div>
+            <div class="t-line t-indent"><span class="t-kw">String</span> location <span class="t-op">=</span> <span class="t-str">"Guntur, AP, India"</span>;</div>
+            <div class="t-line t-indent"><span class="t-kw">String</span> college  <span class="t-op">=</span> <span class="t-str">"VIT-AP University"</span>;</div>
+            <div class="t-line t-indent"><span class="t-kw">double</span> cgpa     <span class="t-op">=</span> <span class="t-num">8.9</span>;</div>
+            <div class="t-line">&nbsp;</div>
+            <div class="t-line t-indent"><span class="t-kw">String[]</span> passion <span class="t-op">=</span> {</div>
+            <div class="t-line t-indent-2"><span class="t-str">"Backend Systems"</span>,</div>
+            <div class="t-line t-indent-2"><span class="t-str">"System Design"</span>,</div>
+            <div class="t-line t-indent-2"><span class="t-str">"Machine Learning"</span>,</div>
+            <div class="t-line t-indent-2"><span class="t-str">"Cloud Architecture"</span></div>
+            <div class="t-line t-indent">};</div>
+            <div class="t-line">&nbsp;</div>
+            <div class="t-line t-indent"><span class="t-kw">boolean</span> openToWork <span class="t-op">=</span> <span class="t-bool">true</span>;</div>
+            <div class="t-line">}</div>
+            <div class="t-line t-comment">// Ready to build something great?</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════ SKILLS ════════════ -->
+  <section id="skills" class="section section-alt">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">Technical Arsenal</div>
+        <h2 class="section-title">Full-stack fluency,<br>backend at heart.</h2>
+      </div>
+
+      <!-- Skill Filter Tabs -->
+      <div class="skill-tabs reveal delay-1">
+        <button class="tab-btn active" data-filter="all">All</button>
+        <button class="tab-btn" data-filter="language">Languages</button>
+        <button class="tab-btn" data-filter="backend">Backend</button>
+        <button class="tab-btn" data-filter="frontend">Frontend</button>
+        <button class="tab-btn" data-filter="database">Databases</button>
+        <button class="tab-btn" data-filter="cloud">Cloud &amp; Tools</button>
+        <button class="tab-btn" data-filter="core">Core CS</button>
+      </div>
+
+      <div class="skills-container reveal delay-2">
+        <!-- Languages -->
+        <div class="skill-group" data-category="language">
+          <div class="skill-group-title">
+            <span class="skill-icon">⟨/⟩</span> Languages
+          </div>
+          <div class="skill-bars">
+            <div class="skill-bar-item">
+              <div class="skill-bar-header"><span>Java</span><span class="skill-pct">92%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="92"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-header"><span>Python</span><span class="skill-pct">80%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="80"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-header"><span>JavaScript</span><span class="skill-pct">78%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="78"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-header"><span>C / C++</span><span class="skill-pct">72%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="72"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-header"><span>SQL</span><span class="skill-pct">85%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="85"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Backend -->
+        <div class="skill-group" data-category="backend">
+          <div class="skill-group-title">
+            <span class="skill-icon">⚙</span> Backend
+          </div>
+          <div class="skill-pills-wrap">
+            <span class="skill-pill">Spring Boot</span>
+            <span class="skill-pill">Node.js</span>
+            <span class="skill-pill">Express.js</span>
+            <span class="skill-pill">REST APIs</span>
+            <span class="skill-pill">WebSockets</span>
+          </div>
+        </div>
+
+        <!-- Frontend -->
+        <div class="skill-group" data-category="frontend">
+          <div class="skill-group-title">
+            <span class="skill-icon">◫</span> Frontend
+          </div>
+          <div class="skill-pills-wrap">
+            <span class="skill-pill">React.js</span>
+            <span class="skill-pill">HTML5</span>
+            <span class="skill-pill">CSS3</span>
+            <span class="skill-pill">Tailwind CSS</span>
+          </div>
+        </div>
+
+        <!-- Databases -->
+        <div class="skill-group" data-category="database">
+          <div class="skill-group-title">
+            <span class="skill-icon">⊞</span> Databases
+          </div>
+          <div class="skill-pills-wrap">
+            <span class="skill-pill">MySQL</span>
+            <span class="skill-pill">PostgreSQL</span>
+            <span class="skill-pill">MongoDB</span>
+            <span class="skill-pill">Redis</span>
+            <span class="skill-pill">Neo4j</span>
+          </div>
+        </div>
+
+        <!-- Cloud -->
+        <div class="skill-group" data-category="cloud">
+          <div class="skill-group-title">
+            <span class="skill-icon">☁</span> Cloud &amp; Tools
+          </div>
+          <div class="skill-pills-wrap">
+            <span class="skill-pill">AWS EC2</span>
+            <span class="skill-pill">AWS S3</span>
+            <span class="skill-pill">Docker</span>
+            <span class="skill-pill">Git</span>
+            <span class="skill-pill">GitHub</span>
+          </div>
+        </div>
+
+        <!-- Core -->
+        <div class="skill-group" data-category="core">
+          <div class="skill-group-title">
+            <span class="skill-icon">◈</span> Core CS
+          </div>
+          <div class="skill-pills-wrap">
+            <span class="skill-pill">Data Structures</span>
+            <span class="skill-pill">Algorithms</span>
+            <span class="skill-pill">OOP</span>
+            <span class="skill-pill">System Design</span>
+            <span class="skill-pill">Multithreading</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════ PROJECTS ════════════ -->
+  <section id="projects" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">Featured Work</div>
+        <h2 class="section-title">Built for scale.<br>Designed to perform.</h2>
+      </div>
+      <div class="projects-grid">
+
+        <!-- Project 1 -->
+        <div class="project-card reveal" data-tilt>
+          <div class="project-card-inner">
+            <div class="project-number">01</div>
+            <div class="project-status">
+              <span class="status-dot live"></span> Completed
+            </div>
+            <h3 class="project-title">Real-Time Fraud Detection Dashboard</h3>
+            <p class="project-summary">
+              Production-grade backend system that processes real-time transaction streams,
+              detects fraud using ML classifiers, and visualises risk via live WebSocket dashboard.
+            </p>
+            <ul class="project-bullets">
+              <li>Scalable backend processing real-time transactions</li>
+              <li>REST APIs + WebSocket for live monitoring</li>
+              <li>ML-based fraud classifier with risk scoring</li>
+              <li>Interactive HTML/CSS/JS dashboard</li>
+            </ul>
+            <div class="project-tags">
+              <span class="tag">Java</span>
+              <span class="tag">Spring Boot</span>
+              <span class="tag">WebSocket</span>
+              <span class="tag">MySQL</span>
+              <span class="tag">Deeplearning4j</span>
+            </div>
+            <div class="project-footer">
+              <a href="https://github.com/tejaswinikanaparthi" target="_blank" class="project-link">
+                View on GitHub
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </div>
+          <div class="card-glow"></div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card reveal delay-2" data-tilt>
+          <div class="project-card-inner">
+            <div class="project-number">02</div>
+            <div class="project-status">
+              <span class="status-dot progress"></span> In Progress
+            </div>
+            <h3 class="project-title">Full Stack E-Commerce Platform</h3>
+            <p class="project-summary">
+              Full-stack e-commerce solution with separate admin and customer modules,
+              role-based access control, and a scalable backend API architecture.
+            </p>
+            <ul class="project-bullets">
+              <li>Admin &amp; customer module separation</li>
+              <li>Role-based auth &amp; authorization (JWT)</li>
+              <li>Scalable RESTful API backend</li>
+              <li>Responsive React.js frontend</li>
+            </ul>
+            <div class="project-tags">
+              <span class="tag">React.js</span>
+              <span class="tag">Node.js</span>
+              <span class="tag">Express.js</span>
+              <span class="tag">MySQL</span>
+              <span class="tag">JWT</span>
+            </div>
+            <div class="project-footer">
+              <a href="https://github.com/tejaswinikanaparthi" target="_blank" class="project-link">
+                View on GitHub
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </div>
+          <div class="card-glow"></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════ EDUCATION ════════════ -->
+  <section id="education" class="section section-alt">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">Education</div>
+        <h2 class="section-title">Academic<br>excellence.</h2>
+      </div>
+      <div class="timeline">
+
+        <div class="timeline-item reveal">
+          <div class="timeline-marker">
+            <div class="marker-dot"></div>
+            <div class="marker-line"></div>
+          </div>
+          <div class="timeline-card">
+            <div class="tc-year">2023 — Expected 2027</div>
+            <div class="tc-institution">VIT-AP University</div>
+            <div class="tc-location">Andhra Pradesh, India</div>
+            <div class="tc-degree">B.Tech — Computer Science &amp; Engineering</div>
+            <div class="tc-badge">CGPA: 8.9 / 10.0</div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal delay-1">
+          <div class="timeline-marker">
+            <div class="marker-dot"></div>
+            <div class="marker-line"></div>
+          </div>
+          <div class="timeline-card">
+            <div class="tc-year">2021 — 2023</div>
+            <div class="tc-institution">Narayana Junior College</div>
+            <div class="tc-location">Andhra Pradesh, India</div>
+            <div class="tc-degree">Intermediate (MPC)</div>
+            <div class="tc-badge">98%</div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal delay-2">
+          <div class="timeline-marker">
+            <div class="marker-dot"></div>
+          </div>
+          <div class="timeline-card">
+            <div class="tc-year">2021</div>
+            <div class="tc-institution">Sri Chaitanya School</div>
+            <div class="tc-location">Andhra Pradesh, India</div>
+            <div class="tc-degree">SSC (10th Grade)</div>
+            <div class="tc-badge golden">100% — Perfect Score 🎯</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════ CERTIFICATIONS ════════════ -->
+  <section id="certs" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">Certifications &amp; Achievements</div>
+        <h2 class="section-title">Recognized.<br>Accomplished.</h2>
+      </div>
+
+      <div class="certs-grid">
+        <div class="cert-card reveal" data-tilt>
+          <div class="cert-badge-icon">☁</div>
+          <div class="cert-info">
+            <div class="cert-title">AWS Academy Graduate</div>
+            <div class="cert-subtitle">Cloud Architecting</div>
+            <div class="cert-issuer">Amazon Web Services</div>
+          </div>
+          <a href="https://www.credly.com/badges/b4e907bb-b4d2-4bc6-8fcb-b3f0ee5af19e/public_url"
+             target="_blank" class="cert-verify-btn">
+            Verify Credential ↗
+          </a>
+        </div>
+
+        <div class="cert-card reveal delay-1" data-tilt>
+          <div class="cert-badge-icon">🛡</div>
+          <div class="cert-info">
+            <div class="cert-title">AWS Academy Graduate</div>
+            <div class="cert-subtitle">Cloud Foundations</div>
+            <div class="cert-issuer">Amazon Web Services</div>
+          </div>
+          <a href="https://www.credly.com/badges/a1e28ca5-f9c0-49f3-9847-4dd7a979458f/public_url"
+             target="_blank" class="cert-verify-btn">
+            Verify Credential ↗
+          </a>
+        </div>
+
+        <div class="cert-card reveal delay-2" data-tilt>
+          <div class="cert-badge-icon">⭐</div>
+          <div class="cert-info">
+            <div class="cert-title">Dean's Academic Merit</div>
+            <div class="cert-subtitle">Top Performer</div>
+            <div class="cert-issuer">VIT-AP University · CGPA 8.9</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="achievements reveal delay-2">
+        <h3 class="ach-title">Key Achievements</h3>
+        <div class="ach-list">
+          <div class="ach-item">
+            <div class="ach-icon">◆</div>
+            <div class="ach-text">Built production-level backend systems integrating real-time ML fraud detection with Spring Boot</div>
+          </div>
+          <div class="ach-item">
+            <div class="ach-icon">◆</div>
+            <div class="ach-text">Strong DSA & problem-solving foundation — consistently top performer in competitive programming challenges</div>
+          </div>
+          <div class="ach-item">
+            <div class="ach-icon">◆</div>
+            <div class="ach-text">Developed full-stack applications with modern architecture patterns (REST, JWT, role-based access)</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════ CONTACT ════════════ -->
+  <section id="contact" class="section section-alt">
+    <div class="container">
+      <div class="contact-center reveal">
+        <div class="section-tag">Contact</div>
+        <h2 class="contact-big">
+          Let's build<br>something <span class="contact-accent">great.</span>
+        </h2>
+        <p class="contact-sub reveal delay-1">
+          Open to internships, collaborations, and great conversations about system design,
+          backend architecture, or anything tech. Drop me a line!
+        </p>
+        <div class="contact-cards reveal delay-2">
+          <a href="mailto:tejaswinikanaparthi2@gmail.com" class="contact-card" data-tilt>
+            <div class="cc-icon">✉</div>
+            <div class="cc-label">Email</div>
+            <div class="cc-value">tejaswinikanaparthi2@gmail.com</div>
+          </a>
+          <a href="https://github.com/tejaswinikanaparthi" target="_blank" class="contact-card" data-tilt>
+            <div class="cc-icon">⌥</div>
+            <div class="cc-label">GitHub</div>
+            <div class="cc-value">tejaswinikanaparthi</div>
+          </a>
+          <a href="https://linkedin.com/in/tejaswini-kanaparthi" target="_blank" class="contact-card" data-tilt>
+            <div class="cc-icon">◈</div>
+            <div class="cc-label">LinkedIn</div>
+            <div class="cc-value">tejaswini-kanaparthi</div>
+          </a>
+          <a href="tel:+919652654297" class="contact-card" data-tilt>
+            <div class="cc-icon">✆</div>
+            <div class="cc-label">Phone</div>
+            <div class="cc-value">+91-9652654297</div>
+          </a>
+        </div>
+        <a href="mailto:tejaswinikanaparthi2@gmail.com" class="btn btn-primary btn-large ripple reveal delay-3">
+          <span>Say Hello 👋</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════ FOOTER ════════════ -->
+  <footer>
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <span class="nav-logo">KT<span class="logo-dot">.</span></span>
+        <span class="footer-sub">Kanaparthi Tejaswini · Guntur, AP, India</span>
+      </div>
+      <div class="footer-right">
+        Built with HTML / CSS / JS · © 2025
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
 </body>
 </html>
